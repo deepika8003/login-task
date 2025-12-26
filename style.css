@@ -48,13 +48,17 @@
    .play {
      position: absolute;
      right: 0;
-     background-color: white;
      border-radius: 50%;
+     height: 20px;
+     width: 20px;
      z-index: 1;
-     transform: translatex(25px);
-     padding: 1px;
-     box-shadow: 1px 1px 5px rgb(237, 235, 235);
+     display: flex;
+     align-items: center;
+   }
 
+   .play i {
+     border: 5px solid white;
+     border-radius: 50%;
    }
 
    /*right box*/
